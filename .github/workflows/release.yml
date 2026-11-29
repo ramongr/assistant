@@ -30,7 +30,7 @@ jobs:
         run: bundle exec rake test
 
       - name: Configure trusted publishing
-        uses: rubygems/configure-rubygems-credentials@v2.1.0
+        uses: rubygems/configure-rubygems-credentials@v2.2.0
 
       - name: Build gem
         run: gem build assistant.gemspec
